@@ -1848,7 +1848,7 @@
 			(uuid "f6019df1-2552-482a-b335-b13b7507851c")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C223")
 					(unit 1)
@@ -1909,7 +1909,7 @@
 			(uuid "04e6b43c-c75a-4cdc-a9a4-a406b9400aee")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C224")
 					(unit 1)
@@ -1970,7 +1970,7 @@
 			(uuid "4a7d8067-049c-49d2-baab-bdc97c4cb845")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C225")
 					(unit 1)
@@ -2030,7 +2030,7 @@
 			(uuid "a6f88d5a-4c7d-4a3d-baf4-f6a4b1ed01e0")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C226")
 					(unit 1)
@@ -2110,7 +2110,7 @@
 			(uuid "43b9e00b-7813-4297-bce2-991da6b0877c")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q201")
 					(unit 1)
@@ -2179,7 +2179,7 @@
 			(uuid "f522a13f-79de-4ae2-ba3c-9df59b58145b")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q202")
 					(unit 1)
@@ -2237,7 +2237,7 @@
 			(uuid "ba7e9830-8de8-4cf4-b755-e484271988f2")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R220")
 					(unit 1)
@@ -2295,7 +2295,7 @@
 			(uuid "1ace2789-f89a-46d7-842a-acf6ba7887d0")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D203")
 					(unit 1)
@@ -2355,7 +2355,7 @@
 			(uuid "c7582b3b-704a-4e84-8f99-d25997d4d8be")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R221")
 					(unit 1)
@@ -2413,7 +2413,7 @@
 			(uuid "24ce010a-ae53-4ed4-ba72-3ea1ae1e2362")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R222")
 					(unit 1)
@@ -2471,7 +2471,7 @@
 			(uuid "5e57027d-26a4-45b2-8849-e64b991f1922")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D204")
 					(unit 1)
@@ -2531,7 +2531,7 @@
 			(uuid "9a3b6239-331e-4a3a-b6e4-8001e75672d9")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R223")
 					(unit 1)
@@ -2597,7 +2597,7 @@
 			(uuid "7fec31ac-7672-437a-9ad5-aaa870daef6b")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R224")
 					(unit 1)
@@ -2653,7 +2653,7 @@
 			(uuid "4ed1c65e-ae84-43dd-8655-a40232c04f19")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR022")
 					(unit 1)
@@ -2713,7 +2713,7 @@
 			(uuid "bf7bf9d8-76b1-434d-9888-c4f3ef977eb9")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C227")
 					(unit 1)
@@ -2773,7 +2773,7 @@
 			(uuid "639864d2-1af6-4076-8cda-c16fd2828656")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C228")
 					(unit 1)
@@ -2843,7 +2843,7 @@
 			(uuid "48e46ea5-5542-4cee-8b55-ba8497df0ef3")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R225")
 					(unit 1)
@@ -2903,7 +2903,7 @@
 			(uuid "edb11cd9-d27e-41b1-8a5c-905a35267fcb")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R226")
 					(unit 1)
@@ -2963,7 +2963,7 @@
 			(uuid "6d66fc74-b0ee-4b82-ab1b-34c29825d152")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R227")
 					(unit 1)
@@ -3023,7 +3023,7 @@
 			(uuid "2326f0b4-9987-4362-a6b9-ea243e5df84c")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C229")
 					(unit 1)
@@ -3103,7 +3103,7 @@
 			(uuid "52b03196-0058-4f4f-b056-167dce329c4f")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q203")
 					(unit 1)
@@ -3172,7 +3172,7 @@
 			(uuid "ffde97f2-a418-4a5f-825c-5b62fa98334c")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q204")
 					(unit 1)
@@ -3230,7 +3230,7 @@
 			(uuid "8f89ef31-4389-498a-84d5-3f9ddd8c8207")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R228")
 					(unit 1)
@@ -3288,7 +3288,7 @@
 			(uuid "cb692ce8-3044-4c66-904a-c9aa996954dd")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D205")
 					(unit 1)
@@ -3348,7 +3348,7 @@
 			(uuid "4d1cd848-4eac-4570-b8e5-178bd60aeedf")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R229")
 					(unit 1)
@@ -3406,7 +3406,7 @@
 			(uuid "ddb7caeb-d1df-43b1-918b-13d998998e9d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R230")
 					(unit 1)
@@ -3464,7 +3464,7 @@
 			(uuid "b51cdfd9-2381-4e0f-93ba-4fc84c1b8ac8")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D206")
 					(unit 1)
@@ -3524,7 +3524,7 @@
 			(uuid "b7ff919b-df7e-479f-bcd5-fcbeacc7ccfd")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R231")
 					(unit 1)
@@ -3590,7 +3590,7 @@
 			(uuid "5187e098-38dc-4185-9759-f41790ddf720")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R232")
 					(unit 1)
@@ -3646,7 +3646,7 @@
 			(uuid "58513eb1-2f88-4bf4-8ddd-b1c61178c7e4")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR023")
 					(unit 1)
@@ -3706,7 +3706,7 @@
 			(uuid "3eda8154-4d0b-476f-afc6-9a9a4cfbcba1")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C230")
 					(unit 1)
@@ -3766,7 +3766,7 @@
 			(uuid "385c045a-03ae-4a89-8c59-d2480c8d2641")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C231")
 					(unit 1)
@@ -3836,7 +3836,7 @@
 			(uuid "2e529e00-06a7-4927-a7c2-420af6f97004")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R233")
 					(unit 1)
@@ -3896,7 +3896,7 @@
 			(uuid "8fbea76e-bfd9-4bfc-a728-30e0ca364a5a")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R234")
 					(unit 1)
@@ -3956,7 +3956,7 @@
 			(uuid "2f16ea9a-8845-417f-8147-570ec88e5181")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R235")
 					(unit 1)
@@ -4016,7 +4016,7 @@
 			(uuid "3b50eb72-2eaa-462c-9911-2af5cff0f0e6")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C232")
 					(unit 1)
@@ -4096,7 +4096,7 @@
 			(uuid "545daec6-b25c-414a-86f6-70ad047dc9a9")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q205")
 					(unit 1)
@@ -4165,7 +4165,7 @@
 			(uuid "94edb2bc-9abb-4c8d-b780-24b769e19159")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "Q206")
 					(unit 1)
@@ -4223,7 +4223,7 @@
 			(uuid "1af300a5-41ea-4069-aeda-1d7a429c1831")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R236")
 					(unit 1)
@@ -4281,7 +4281,7 @@
 			(uuid "dd8cddc7-a545-498e-8d2e-99898f178af6")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D207")
 					(unit 1)
@@ -4341,7 +4341,7 @@
 			(uuid "3b92f68b-8454-4dec-be0a-2ddb6481fdba")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R237")
 					(unit 1)
@@ -4399,7 +4399,7 @@
 			(uuid "337d542d-865a-4de1-8973-268608f1389d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R238")
 					(unit 1)
@@ -4457,7 +4457,7 @@
 			(uuid "dc39c651-b6bc-405c-9a3f-426663e5ac8d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D208")
 					(unit 1)
@@ -4517,7 +4517,7 @@
 			(uuid "04302463-63e2-46a4-bf05-87fa428bb8ef")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R239")
 					(unit 1)
@@ -4573,7 +4573,7 @@
 			(uuid "cf3b4263-8088-4cbd-ace3-8037d2e86169")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR024")
 					(unit 1)
@@ -4633,7 +4633,7 @@
 			(uuid "029edbe0-2bad-4df0-baeb-6c11cb2312e1")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C233")
 					(unit 1)
@@ -4693,7 +4693,7 @@
 			(uuid "6dcdd936-2262-496b-ad4d-c5d0f81fde35")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C234")
 					(unit 1)
@@ -4807,7 +4807,7 @@
 			(uuid "0d842386-a2c2-4def-b639-24bf22f865d8")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "J2")
 					(unit 1)
@@ -4914,7 +4914,7 @@
 			(uuid "a439eee4-7e65-4c98-8b5e-c41507f78d3d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "J15")
 					(unit 1)
@@ -4974,7 +4974,7 @@
 			(uuid "118bc616-abcf-4612-afed-9048748d13aa")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R240")
 					(unit 1)
@@ -5032,7 +5032,7 @@
 			(uuid "9d59c151-12e7-463b-b019-a073d9f37bc8")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "R241")
 					(unit 1)
@@ -5092,7 +5092,7 @@
 			(uuid "ccdeec70-280a-41aa-a4bf-cbfca1aafa01")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D209")
 					(unit 1)
@@ -5152,7 +5152,7 @@
 			(uuid "49329386-9a0f-45e7-ae9e-ec3fd553992c")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "D210")
 					(unit 1)
@@ -5212,7 +5212,7 @@
 			(uuid "62032d8e-7e05-45fb-b5e0-a76a239811c7")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "C235")
 					(unit 1)
@@ -5595,7 +5595,7 @@
 			(uuid "fd88c434-3e38-49fb-a2c7-6df680e52f1b")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR215")
 					(unit 1)
@@ -5651,7 +5651,7 @@
 			(uuid "8dbad757-c10f-4f96-9898-c2e0d2fc3a51")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR216")
 					(unit 1)
@@ -5707,7 +5707,7 @@
 			(uuid "61a33a98-fa6d-41a5-ada5-68b2ea4573fb")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR217")
 					(unit 1)
@@ -5763,7 +5763,7 @@
 			(uuid "2896d87a-8af5-420b-928f-a67ac811aab5")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR218")
 					(unit 1)
@@ -5819,7 +5819,7 @@
 			(uuid "e4587d57-ea21-4ac3-851f-b7a8de8f757e")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR219")
 					(unit 1)
@@ -5875,7 +5875,7 @@
 			(uuid "8ff6d1d1-2cc2-4093-a6c9-097d862dc14f")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR220")
 					(unit 1)
@@ -5931,7 +5931,7 @@
 			(uuid "451086aa-f7cb-48a0-b079-23a89e410705")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR221")
 					(unit 1)
@@ -5987,7 +5987,7 @@
 			(uuid "62914bbc-e3f0-4b05-a1f3-056980d2670a")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR222")
 					(unit 1)
@@ -6043,7 +6043,7 @@
 			(uuid "c67c2e04-5cd6-4758-85ad-499c19dae64d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR223")
 					(unit 1)
@@ -6099,7 +6099,7 @@
 			(uuid "737122f7-91cc-4d9a-a403-2e4b2ab99457")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR224")
 					(unit 1)
@@ -6155,7 +6155,7 @@
 			(uuid "6a46cb9f-2402-4c45-8be8-701d95962677")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR225")
 					(unit 1)
@@ -6211,7 +6211,7 @@
 			(uuid "a178143b-447e-4833-9baf-e905a9ae77be")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR226")
 					(unit 1)
@@ -6267,7 +6267,7 @@
 			(uuid "dbf7fdd6-cb3d-4a5f-aec6-23f27e3903de")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR227")
 					(unit 1)
@@ -6323,7 +6323,7 @@
 			(uuid "1860be50-87ed-4540-88cf-a66391e8db41")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR228")
 					(unit 1)
@@ -6380,7 +6380,7 @@
 			(uuid "d7256e88-3c71-456f-a70f-ce8b718cce6d")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR229")
 					(unit 1)
@@ -6437,7 +6437,7 @@
 			(uuid "c51d210e-5821-4332-82d5-5401a4e7b0b5")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR230")
 					(unit 1)
@@ -6497,7 +6497,7 @@
 			(uuid "7bd258d0-db87-422d-b6ac-8b5ffb06e3fd")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR231")
 					(unit 1)
@@ -6553,7 +6553,7 @@
 			(uuid "d02ec186-d442-4a7e-978f-677596a4d6a8")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR232")
 					(unit 1)
@@ -6609,7 +6609,7 @@
 			(uuid "c7c510f7-53b1-418e-8bad-32bf7b0be0b7")
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75"
 					(reference "#PWR233")
 					(unit 1)

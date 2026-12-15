@@ -106,7 +106,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_eingang.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_eingang.kicad_sch"
 			(at 20.32 69.168 0)
 			(effects
 				(font
@@ -117,7 +117,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "2")
 				)
@@ -194,7 +194,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_einaus.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_einaus.kicad_sch"
 			(at 218.44 69.168 0)
 			(effects
 				(font
@@ -205,7 +205,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "3")
 				)
@@ -282,7 +282,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_v24.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_v24.kicad_sch"
 			(at 86.36000000000001 69.168 0)
 			(effects
 				(font
@@ -293,7 +293,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "4")
 				)
@@ -370,7 +370,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_v5.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_v5.kicad_sch"
 			(at 152.4 69.168 0)
 			(effects
 				(font
@@ -381,7 +381,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "5")
 				)
@@ -458,7 +458,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_esp.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_esp.kicad_sch"
 			(at 20.32 109.808 0)
 			(effects
 				(font
@@ -469,7 +469,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "6")
 				)
@@ -546,7 +546,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_kamera.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_kamera.kicad_sch"
 			(at 86.36000000000001 109.808 0)
 			(effects
 				(font
@@ -557,7 +557,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "7")
 				)
@@ -634,7 +634,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_anschl.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_anschl.kicad_sch"
 			(at 152.4 109.808 0)
 			(effects
 				(font
@@ -645,7 +645,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "8")
 				)
@@ -722,7 +722,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_programmierung.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_programmierung.kicad_sch"
 			(at 218.44 109.808 0)
 			(effects
 				(font
@@ -733,7 +733,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "9")
 				)
@@ -810,7 +810,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_regler_m0.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_regler_m0.kicad_sch"
 			(at 20.32 150.448 0)
 			(effects
 				(font
@@ -821,7 +821,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "10")
 				)
@@ -898,7 +898,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_endstufe_m0.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_endstufe_m0.kicad_sch"
 			(at 86.36000000000001 150.448 0)
 			(effects
 				(font
@@ -909,7 +909,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "11")
 				)
@@ -986,7 +986,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_regler_m1.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_regler_m1.kicad_sch"
 			(at 152.4 150.448 0)
 			(effects
 				(font
@@ -997,7 +997,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "12")
 				)
@@ -1074,7 +1074,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ORT_Trolley_Regler_endstufe_m1.kicad_sch"
+		(property "Sheetfile" "GTX_PCB_ORT_001_R01_endstufe_m1.kicad_sch"
 			(at 218.44 150.448 0)
 			(effects
 				(font
@@ -1085,7 +1085,7 @@
 			)
 		)
 		(instances
-			(project "ORT_Trolley_Regler"
+			(project "GTX_PCB_ORT_001_R01"
 				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
 					(page "13")
 				)

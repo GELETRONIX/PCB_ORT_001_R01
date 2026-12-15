@@ -1,5 +1,5 @@
-(session "ORT_Trolley_Regler"
-  (base_design "ORT_Trolley_Regler")
+(session "GTX_PCB_ORT_001_R01"
+  (base_design "GTX_PCB_ORT_001_R01")
   (placement
     (resolution um 10)
     (component "MountingHole:MountingHole_3.2mm_M3"

@@ -92,7 +92,7 @@
             "type": "footprint_symbol_field_mismatch"
         }
     ],
-    "source": "ORT_Trolley_Regler.kicad_pcb",
+    "source": "GTX_PCB_ORT_001_R01.kicad_pcb",
     "unconnected_items": [],
     "violations": [
         {
