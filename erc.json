@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-14T17:42:45",
+    "date": "2026-12-15T14:15:23",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -29,7 +29,7 @@
     "sheets": [
         {
             "path": "/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a",
             "violations": [
                 {
                     "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
@@ -40,7 +40,7 @@
                                 "x": 2.3368,
                                 "y": 1.1938
                             },
-                            "uuid": "cad4ba5a-4095-4af6-bbfc-f53bce1f3df3"
+                            "uuid": "9b838ab6-1ded-4cd8-9258-ba858cf6c5b7"
                         }
                     ],
                     "severity": "warning",
@@ -55,7 +55,7 @@
                                 "x": 2.0574,
                                 "y": 0.8382
                             },
-                            "uuid": "7156b8a5-c2df-43cc-a7f1-bf8f39e9daa6"
+                            "uuid": "2e3eb279-2672-49f9-8b28-0b06d81531d3"
                         }
                     ],
                     "severity": "warning",
@@ -70,7 +70,7 @@
                                 "x": 0.7874,
                                 "y": 1.9431
                             },
-                            "uuid": "f8ed3efa-595c-4833-a6fb-764226127d4c"
+                            "uuid": "0f2de80e-d0f4-4f33-b49a-cdf768bee317"
                         }
                     ],
                     "severity": "warning",
@@ -85,7 +85,7 @@
                                 "x": 1.2192,
                                 "y": 1.9431
                             },
-                            "uuid": "6c500940-733a-40f2-af17-a19d594a57a3"
+                            "uuid": "c0f7c268-7eab-47aa-83df-9aef659deac0"
                         }
                     ],
                     "severity": "warning",
@@ -100,7 +100,7 @@
                                 "x": 3.7592,
                                 "y": 1.9177
                             },
-                            "uuid": "542b78b7-3357-4ed2-9077-cebc78328fe8"
+                            "uuid": "2af427d1-1f41-4437-a61f-3b833fff45bb"
                         }
                     ],
                     "severity": "warning",
@@ -115,7 +115,7 @@
                                 "x": 0.7874,
                                 "y": 1.9431
                             },
-                            "uuid": "c7c049b9-0fde-4100-b789-77356c1841ee"
+                            "uuid": "fae93bdf-b853-4d7e-ac1e-a74b23dabe37"
                         }
                     ],
                     "severity": "warning",
@@ -130,7 +130,7 @@
                                 "x": 1.2192,
                                 "y": 1.9431
                             },
-                            "uuid": "079cb87c-89d0-4881-a5e1-5a0cad2fa635"
+                            "uuid": "ce9e7ab1-78a9-4d83-8b01-861f7f3d6590"
                         }
                     ],
                     "severity": "warning",
@@ -145,7 +145,7 @@
                                 "x": 1.016,
                                 "y": 0.5334
                             },
-                            "uuid": "a0370a8a-6baa-42d1-b683-a9edfc9283ee"
+                            "uuid": "1fb67d1c-354a-4de3-bb1f-a403446d23c1"
                         }
                     ],
                     "severity": "warning",
@@ -160,7 +160,7 @@
                                 "x": 0.8636,
                                 "y": 0.8382
                             },
-                            "uuid": "fcc5a1c7-1f25-4ecd-9638-77ca5f109565"
+                            "uuid": "f285ddfe-898d-4c6c-ba1f-13bdacefd807"
                         }
                     ],
                     "severity": "warning",
@@ -170,62 +170,62 @@
         },
         {
             "path": "/Eingang/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/1f1ad8e3-e52b-40b1-b533-18eb8ad22928",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/9304064d-8f7d-4c78-82da-5fb6d84b3c63",
             "violations": []
         },
         {
             "path": "/EinAus/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/346a6692-4647-473e-be32-8cb5bf120f3d",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/03b01aec-4338-4868-bf3e-3466fd1c0289",
             "violations": []
         },
         {
             "path": "/24V/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/9986a62c-33e3-4bc0-98e9-5f92e78b9522",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/cba5085c-cf05-4b3a-b67c-f9ea5afee924",
             "violations": []
         },
         {
             "path": "/5V_3V3/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/d81384f7-a3ff-419a-b077-7f0b44f29955",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/7461047b-159d-4de3-843f-eef69959d306",
             "violations": []
         },
         {
             "path": "/ESP32/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/517a5fe0-caa8-43d2-82cc-61d92571c5c8",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/35261383-e011-42a8-b0c5-f2d47c587a60",
             "violations": []
         },
         {
             "path": "/Kamera/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/9e0d3538-052f-4a54-8260-ad2606a3e1cd",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/d39253ee-2541-4a17-b8f7-c2e7c9fdd8a7",
             "violations": []
         },
         {
             "path": "/Anschluesse/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/142e2323-bb33-442b-b18c-83f13be3345a",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/61af9db9-2cee-49f2-a9aa-7065ba0974dd",
             "violations": []
         },
         {
             "path": "/Programmierung/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/392ee685-4894-42b1-be20-4e4ecbef69ba",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/47397242-5ad5-4daa-853d-d33c67e3847e",
             "violations": []
         },
         {
             "path": "/Regler_M0/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/ac00fb28-f97d-4b47-870d-ff7fc2f333fb",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/3723ba4d-de40-4dcb-b54c-83a8014ba22b",
             "violations": []
         },
         {
             "path": "/Endstufe_M0/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/2f9df9b9-c152-4056-b622-1a455ca590eb",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/1610d55c-a926-44b5-9cbd-7820d906e03b",
             "violations": []
         },
         {
             "path": "/Regler_M1/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/e9aa9190-5cd5-477e-8f67-c895aff156e6",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/3d61389d-07fa-4b9d-a93c-34867102da56",
             "violations": []
         },
         {
             "path": "/Endstufe_M1/",
-            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75",
+            "uuid_path": "/5291c8ce-87a9-4764-a29d-2ec4fc044d6a/5e9a97e5-59b0-422c-94a7-20f95cf1d70d",
             "violations": []
         }
     ],
