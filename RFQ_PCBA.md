@@ -68,7 +68,7 @@ Please quote **turnkey**: you buy all parts.
 - The BOM file gives manufacturer and manufacturer part number (MPN) for every line.
 - Semiconductors and connectors: original manufacturer part only. The main parts are also listed below.
 - Resistors and ceramic capacitors: the MPN in the BOM is our proposal. You may use another brand (for example Yageo, Samsung, Murata) if value, tolerance, voltage, dielectric and package are the same.
-- Electrolytic capacitors 220 µF / 63 V (C123–C126, C223–C226): body 10 mm diameter, **maximum height 20 mm**, lead pitch 5 mm. Please check the height if you propose another part.
+- Electrolytic capacitors 220 µF / 63 V (C123–C126, C223–C226): Rubycon 63ZLJ220M10X16, body 10 mm × 16 mm, lead pitch 5 mm. If you propose another part: **maximum height 20 mm** above the board, low-impedance type, 105 °C.
 - Please send us your sourced BOM with manufacturer part numbers for approval **before** you buy.
 - If a part is not available or has a long lead time, please tell us. Do not replace it without our approval.
 

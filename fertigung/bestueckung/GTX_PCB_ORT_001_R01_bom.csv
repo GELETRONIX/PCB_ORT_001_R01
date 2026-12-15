@@ -22,7 +22,7 @@
 "C111,C211","2","10u 25V","C_1210_3225Metric","Samsung Electro-Mechanics","CL32B106KAJNNNE","MLCC 10 uF 25 V X7R 10 % 1210",""
 "C112,C212","2","100n 50V","C_0603_1608Metric","Samsung Electro-Mechanics","CL10B104KB8NNNC","MLCC 100 nF 50 V X7R 10 % 0603",""
 "C119,C120,C121,C219,C220,C221","6","1u 25V","C_0603_1608Metric","Samsung Electro-Mechanics","CL10A105KA8NNNC","MLCC 1 uF 25 V 10 % (0603: X5R, 0805: X7R)",""
-"C123,C124,C125,C126,C223,C224,C225,C226","8","220u 63V","CP_Radial_D10.0mm_P5.00mm","Rubycon","63ZLH220MEFC10X20","Aluminium electrolytic 220 uF 63 V radial 10 x 20 mm, pitch 5 mm, low ESR, 105 C; height max. 20 mm",""
+"C123,C124,C125,C126,C223,C224,C225,C226","8","220u 63V","CP_Radial_D10.0mm_P5.00mm","Rubycon","63ZLJ220M10X16","Aluminium electrolytic 220 uF 63 V radial 10 x 16 mm, pitch 5 mm, low impedance, 105 C; height max. 17.5 mm",""
 "C129,C132,C229,C232","4","220p","C_0603_1608Metric","Samsung Electro-Mechanics","CL10C221JB8NNNC","MLCC 220 pF 50 V C0G 5 % 0603",""
 "C135","1","1u 25V","C_0805_2012Metric","Samsung Electro-Mechanics","CL21B105KAFNNNE","MLCC 1 uF 25 V 10 % (0603: X5R, 0805: X7R)",""
 "D1","1","MBRB20100CT","TO-263-2","onsemi","MBRB20100CTT4G","Dual Schottky 20 A 100 V D2PAK",""

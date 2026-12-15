@@ -25,6 +25,6 @@ KiCad-10-Projekt `GTX_PCB_ORT_001_R01` (im Repository ORT_MQTT: `ORT_Trolley_Reg
 
 ## Stand
 
-Schaltplan und Layout werden von Python-Skripten erzeugt (Repository ORT_MQTT, `ORT-Trolley/cad`, Stand 4599ee4);
+Schaltplan und Layout werden von Python-Skripten erzeugt (Repository ORT_MQTT, `ORT-Trolley/cad`, Stand 9ceb66f);
 Änderungen dort vornehmen, nicht von Hand in KiCad. Die Fertigungsdaten sind erzeugt, aber noch von keinem Hersteller geprüft (DFM); die Stückliste nennt Hersteller und Herstellernummer je Zeile,
 davon ist nur ein Teil bei Distributoren nachgesehen. Die Schaltung ist nicht aufgebaut und nicht gemessen.
