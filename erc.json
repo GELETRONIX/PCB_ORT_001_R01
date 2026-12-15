@@ -1,0 +1,233 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T17:42:45",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342",
+            "violations": [
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3368,
+                                "y": 1.1938
+                            },
+                            "uuid": "cad4ba5a-4095-4af6-bbfc-f53bce1f3df3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'USB_C_Receptacle_USB2.0_16P' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J7 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 0.8382
+                            },
+                            "uuid": "7156b8a5-c2df-43cc-a7f1-bf8f39e9daa6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol TH101 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 1.9431
+                            },
+                            "uuid": "f8ed3efa-595c-4833-a6fb-764226127d4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol TH102 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.9431
+                            },
+                            "uuid": "6c500940-733a-40f2-af17-a19d594a57a3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol TH103 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 1.9177
+                            },
+                            "uuid": "542b78b7-3357-4ed2-9077-cebc78328fe8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol TH201 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 1.9431
+                            },
+                            "uuid": "c7c049b9-0fde-4100-b789-77356c1841ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol TH202 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.9431
+                            },
+                            "uuid": "079cb87c-89d0-4881-a5e1-5a0cad2fa635"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA92' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [MMBTA92]",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 0.5334
+                            },
+                            "uuid": "a0370a8a-6baa-42d1-b683-a9edfc9283ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [MMBTA42]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.8382
+                            },
+                            "uuid": "fcc5a1c7-1f25-4ecd-9638-77ca5f109565"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/Eingang/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/1f1ad8e3-e52b-40b1-b533-18eb8ad22928",
+            "violations": []
+        },
+        {
+            "path": "/EinAus/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/346a6692-4647-473e-be32-8cb5bf120f3d",
+            "violations": []
+        },
+        {
+            "path": "/24V/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/9986a62c-33e3-4bc0-98e9-5f92e78b9522",
+            "violations": []
+        },
+        {
+            "path": "/5V_3V3/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/d81384f7-a3ff-419a-b077-7f0b44f29955",
+            "violations": []
+        },
+        {
+            "path": "/ESP32/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/517a5fe0-caa8-43d2-82cc-61d92571c5c8",
+            "violations": []
+        },
+        {
+            "path": "/Kamera/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/9e0d3538-052f-4a54-8260-ad2606a3e1cd",
+            "violations": []
+        },
+        {
+            "path": "/Anschluesse/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/142e2323-bb33-442b-b18c-83f13be3345a",
+            "violations": []
+        },
+        {
+            "path": "/Programmierung/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/392ee685-4894-42b1-be20-4e4ecbef69ba",
+            "violations": []
+        },
+        {
+            "path": "/Regler_M0/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/ac00fb28-f97d-4b47-870d-ff7fc2f333fb",
+            "violations": []
+        },
+        {
+            "path": "/Endstufe_M0/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/2f9df9b9-c152-4056-b622-1a455ca590eb",
+            "violations": []
+        },
+        {
+            "path": "/Regler_M1/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/e9aa9190-5cd5-477e-8f67-c895aff156e6",
+            "violations": []
+        },
+        {
+            "path": "/Endstufe_M1/",
+            "uuid_path": "/9309f39e-1276-4b5b-8b54-9ed4ca253342/3b726d60-7564-49e3-90d1-8d7bc226bb75",
+            "violations": []
+        }
+    ],
+    "source": "ORT_Trolley_Regler.kicad_sch"
+}

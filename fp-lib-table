@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ORT")(type "KiCad")(uri "${KIPRJMOD}/ORT.pretty")(options "")(descr "ORT-Trolley"))
+)

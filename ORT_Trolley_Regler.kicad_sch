@@ -1,0 +1,1558 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9309f39e-1276-4b5b-8b54-9ed4ca253342")
+	(paper "A4")
+	(title_block
+		(title "Übersicht")
+		(company "Geletronix")
+		(rev "1")
+		(comment 1 "ORT-Trolley Reglerplatine (Leistung + ESP32-S3 + 2 x STSPIN32G4)")
+	)
+	(lib_symbols)
+	(text "ORT-Trolley Reglerplatine: Übersicht"
+		(exclude_from_sim no)
+		(at 20.32 20.32 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "31866372-83e2-45c0-a854-90e9ebcce7b4")
+	)
+	(text "Eine Platine: Versorgung aus dem Akku (10S, 36 V), ESP32-S3 mit Kamera, zwei Motorregler STSPIN32G4 (M0 Fahren, M1 Wenden) mit eigener Firmware."
+		(exclude_from_sim no)
+		(at 20.32 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79fefb68-4d87-4042-b321-9a55eaca805f")
+	)
+	(text "Je Blatt eine Funktion. Signale zwischen den Blättern laufen über globale Labels (eingerahmte Namen), Versorgungen über Symbole (GND, +3V3, +5V, +24V ...)."
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a718396f-21b1-4e6e-9222-cf4cfea07da4")
+	)
+	(text "Leistung"
+		(exclude_from_sim no)
+		(at 20.32 39.37 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa1a5765-5bf5-419b-b222-684e2246b5de")
+	)
+	(text "Steuerung und Anschlüsse"
+		(exclude_from_sim no)
+		(at 20.32 80.01 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3a4a4d4-56a8-4329-8456-194205451050")
+	)
+	(text "Motorregler (je Achse ein STSPIN32G4, SPI zum ESP32)"
+		(exclude_from_sim no)
+		(at 20.32 120.65 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf3bdf3d-f66d-4f87-85c7-aa1025c52b68")
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "1f1ad8e3-e52b-40b1-b533-18eb8ad22928")
+		(property "Sheetname" "Eingang"
+			(at 20.32 45.008 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_eingang.kicad_sch"
+			(at 20.32 69.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Blatt 2: Akku, Laden, Hauptschalter"
+		(exclude_from_sim no)
+		(at 21.59 50.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc33b12f-c04c-4084-bc5d-232c7266beba")
+	)
+	(text "Akku J3, Laden J4"
+		(exclude_from_sim no)
+		(at 21.59 55.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "058ce5dd-a9c9-48f9-812e-d4fa807edebc")
+	)
+	(text "Verpolschutz D1, TVS D3"
+		(exclude_from_sim no)
+		(at 21.59 59.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c882822e-21d0-467b-9a5e-05858219aebb")
+	)
+	(text "Hauptschalter LM5060 + Q1 -> SYS"
+		(exclude_from_sim no)
+		(at 21.59 62.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0e49cd7-10c7-4600-a6ce-37e887a086f2")
+	)
+	(sheet
+		(at 218.44 45.72)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "346a6692-4647-473e-be32-8cb5bf120f3d")
+		(property "Sheetname" "EinAus"
+			(at 218.44 45.008 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_einaus.kicad_sch"
+			(at 218.44 69.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "Blatt 3: Ein/Aus: Taster und Selbsthaltung"
+		(exclude_from_sim no)
+		(at 219.71 50.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c4c0adc-5e6a-42ea-8252-0b7d7aeb4642")
+	)
+	(text "Taster startet (D2 -> EIN)"
+		(exclude_from_sim no)
+		(at 219.71 55.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5170e000-1edb-4f1a-9a8d-0ee41804234f")
+	)
+	(text "ESP hält über PWR_HOLD"
+		(exclude_from_sim no)
+		(at 219.71 59.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad8e8677-bd6c-4145-b444-4dea99f4e668")
+	)
+	(text "USB hält ebenfalls"
+		(exclude_from_sim no)
+		(at 219.71 62.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ea767eb-f127-43f1-9b4e-dc10c65af57d")
+	)
+	(sheet
+		(at 86.36000000000001 45.72)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "9986a62c-33e3-4bc0-98e9-5f92e78b9522")
+		(property "Sheetname" "24V"
+			(at 86.36000000000001 45.008 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_v24.kicad_sch"
+			(at 86.36000000000001 69.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Blatt 4: 24 V / 2 A für die LED-Fluter"
+		(exclude_from_sim no)
+		(at 87.63000000000001 50.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f420ce1-c8bb-40c3-8224-bf5f97f679a1")
+	)
+	(text "TPS54360 (U2)"
+		(exclude_from_sim no)
+		(at 87.63000000000001 55.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "781263ba-4948-45bd-a75d-90f1f523146b")
+	)
+	(text "SYS -> +24 V / 2 A"
+		(exclude_from_sim no)
+		(at 87.63000000000001 59.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af8987c2-5264-436f-966e-1d980539b007")
+	)
+	(text "für die LED-Fluter"
+		(exclude_from_sim no)
+		(at 87.63000000000001 62.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5cccfc8-2e2c-4e75-9ad9-19e5c3e3b425")
+	)
+	(sheet
+		(at 152.4 45.72)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "d81384f7-a3ff-419a-b077-7f0b44f29955")
+		(property "Sheetname" "5V_3V3"
+			(at 152.4 45.008 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_v5.kicad_sch"
+			(at 152.4 69.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Blatt 5: 5 V / 1 A und 3,3 V"
+		(exclude_from_sim no)
+		(at 153.67000000000002 50.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e4f0548-9eb1-4d26-8fe6-62bdcac86b98")
+	)
+	(text "LM5164 (U3): SYS -> +5 V / 1 A"
+		(exclude_from_sim no)
+		(at 153.67000000000002 55.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62275cf4-fa1e-4277-a2dc-099415736e0c")
+	)
+	(text "LDO AP7361C (U7): +3,3 V"
+		(exclude_from_sim no)
+		(at 153.67000000000002 59.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdfe3e89-23f1-4950-85c5-191b29cf90b4")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 153.67000000000002 62.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8484a9c5-3c4e-42ee-a273-8891fb69f167")
+	)
+	(sheet
+		(at 20.32 86.36)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "517a5fe0-caa8-43d2-82cc-61d92571c5c8")
+		(property "Sheetname" "ESP32"
+			(at 20.32 85.648 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_esp.kicad_sch"
+			(at 20.32 109.808 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "Blatt 6: ESP32-S3, USB-C"
+		(exclude_from_sim no)
+		(at 21.59 90.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2314711f-0fe2-409e-8453-f31873d3f2a1")
+	)
+	(text "ESP32-S3-WROOM-1U (U6)"
+		(exclude_from_sim no)
+		(at 21.59 95.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1216e1a-e42f-467d-9b83-013577373567")
+	)
+	(text "Reset/Boot, Status-LED,"
+		(exclude_from_sim no)
+		(at 21.59 99.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53f2479b-52bb-4dd2-bd0f-70c778f3da24")
+	)
+	(text "Schienenerkennung, USB-C"
+		(exclude_from_sim no)
+		(at 21.59 103.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b86bc939-9ed1-4faa-a29f-5f4cc6135467")
+	)
+	(sheet
+		(at 86.36000000000001 86.36)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "9e0d3538-052f-4a54-8260-ad2606a3e1cd")
+		(property "Sheetname" "Kamera"
+			(at 86.36000000000001 85.648 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_kamera.kicad_sch"
+			(at 86.36000000000001 109.808 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "Blatt 7: Kamera OV5640"
+		(exclude_from_sim no)
+		(at 87.63000000000001 90.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "79777ef4-e482-4184-a8c1-a33ffb807b32")
+	)
+	(text "OV5640 an FPC J6"
+		(exclude_from_sim no)
+		(at 87.63000000000001 95.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90feaf48-3e97-4245-b152-c56f5cdcfe25")
+	)
+	(text "LDOs 2,8 V (U10), 1,5 V (U11)"
+		(exclude_from_sim no)
+		(at 87.63000000000001 99.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddc587a3-7e48-4186-9998-5cfc32058d91")
+	)
+	(text "RESET per RC"
+		(exclude_from_sim no)
+		(at 87.63000000000001 103.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e8e2513-3e94-41b3-8eae-61e36d00344d")
+	)
+	(sheet
+		(at 152.4 86.36)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "142e2323-bb33-442b-b18c-83f13be3345a")
+		(property "Sheetname" "Anschluesse"
+			(at 152.4 85.648 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_anschl.kicad_sch"
+			(at 152.4 109.808 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "Blatt 8: LED-Daten, J5 (WT), J8 (Taster), CAN, Lötflächen"
+		(exclude_from_sim no)
+		(at 153.67000000000002 90.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7600e831-d77d-4f6c-b7f3-e4aac3034c65")
+	)
+	(text "LED-Daten 3,3 -> 5 V (U4)"
+		(exclude_from_sim no)
+		(at 153.67000000000002 95.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bcec17d-d3fe-488a-b5ba-cbc662f1a8a0")
+	)
+	(text "Fluter J5 (WT), Taster J8"
+		(exclude_from_sim no)
+		(at 153.67000000000002 99.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d35fbdd-e9ff-48fe-98c1-ad0257fa7834")
+	)
+	(text "Qwiic J13 (OLED), J14 (frei)"
+		(exclude_from_sim no)
+		(at 153.67000000000002 103.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c19a828a-f6d0-4b48-b010-ca7b64da5c47")
+	)
+	(sheet
+		(at 218.44 86.36)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "392ee685-4894-42b1-be20-4e4ecbef69ba")
+		(property "Sheetname" "Programmierung"
+			(at 218.44 85.648 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_programmierung.kicad_sch"
+			(at 218.44 109.808 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text "Blatt 9: SWD-Stecker für beide Regler, Befestigung"
+		(exclude_from_sim no)
+		(at 219.71 90.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "50260d6c-efac-4a0e-801e-a7beb334ba36")
+	)
+	(text "SWD-Stecker J11 (2x5, RM 1,27)"
+		(exclude_from_sim no)
+		(at 219.71 95.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d68bf30-77c0-4390-af43-d97499eaaa05")
+	)
+	(text "Auswahl M0/M1 über J12"
+		(exclude_from_sim no)
+		(at 219.71 99.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3463ad03-0e56-45e9-855d-ef47eee4e7ea")
+	)
+	(text "M3-Befestigung H1-H8"
+		(exclude_from_sim no)
+		(at 219.71 103.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c71ca5aa-7304-489a-8eec-13899ae9e769")
+	)
+	(sheet
+		(at 20.32 127.0)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "ac00fb28-f97d-4b47-870d-ff7fc2f333fb")
+		(property "Sheetname" "Regler_M0"
+			(at 20.32 126.288 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_regler_m0.kicad_sch"
+			(at 20.32 150.448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "10")
+				)
+			)
+		)
+	)
+	(text "Blatt 10: Regler M0 (Fahren): STSPIN32G4"
+		(exclude_from_sim no)
+		(at 21.59 131.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b295b2df-bfd9-400a-aff0-85e2dbe9476f")
+	)
+	(text "STSPIN32G4 (U101), Achse 0"
+		(exclude_from_sim no)
+		(at 21.59 136.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ebdf8174-5126-499c-a976-e96e058c5edf")
+	)
+	(text "Hall, Messungen"
+		(exclude_from_sim no)
+		(at 21.59 140.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ef5f3ce-9d7d-44bd-88e6-d937e87ff594")
+	)
+	(text "SPI zum ESP32"
+		(exclude_from_sim no)
+		(at 21.59 144.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b24f3af6-1f6d-4c69-9bee-f966c49c1375")
+	)
+	(sheet
+		(at 86.36000000000001 127.0)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "2f9df9b9-c152-4056-b622-1a455ca590eb")
+		(property "Sheetname" "Endstufe_M0"
+			(at 86.36000000000001 126.288 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_endstufe_m0.kicad_sch"
+			(at 86.36000000000001 150.448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "11")
+				)
+			)
+		)
+	)
+	(text "Blatt 11: Endstufe M0 (Fahren), Motorstecker J1"
+		(exclude_from_sim no)
+		(at 87.63000000000001 131.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab0b91f8-81ce-4e3a-8d98-8c2dddf67192")
+	)
+	(text "6 x BSC030N08NS5, 2 x 1 mOhm"
+		(exclude_from_sim no)
+		(at 87.63000000000001 136.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a4efb86-e8bd-4d34-923b-a3455baabc5b")
+	)
+	(text "Motorstecker J1 (Fahren)"
+		(exclude_from_sim no)
+		(at 87.63000000000001 140.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88b01837-cbf5-43ab-afb8-e9de5070f241")
+	)
+	(text "Bremswiderstand 2 Ohm / 5 W + NTC"
+		(exclude_from_sim no)
+		(at 87.63000000000001 144.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "783bc0f1-4c8c-4253-af9e-6b36c481f701")
+	)
+	(sheet
+		(at 152.4 127.0)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "e9aa9190-5cd5-477e-8f67-c895aff156e6")
+		(property "Sheetname" "Regler_M1"
+			(at 152.4 126.288 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_regler_m1.kicad_sch"
+			(at 152.4 150.448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "12")
+				)
+			)
+		)
+	)
+	(text "Blatt 12: Regler M1 (Wenden): STSPIN32G4"
+		(exclude_from_sim no)
+		(at 153.67000000000002 131.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "14cfdc7c-3c8e-44f3-a3a8-6dafc057d424")
+	)
+	(text "STSPIN32G4 (U201), Achse 1"
+		(exclude_from_sim no)
+		(at 153.67000000000002 136.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "684589e2-4abf-4834-b78b-ec809fdbdef2")
+	)
+	(text "Hall, Messungen"
+		(exclude_from_sim no)
+		(at 153.67000000000002 140.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "12beb747-4567-4d4e-957c-77486eae024a")
+	)
+	(text "SPI zum ESP32"
+		(exclude_from_sim no)
+		(at 153.67000000000002 144.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "534f8123-316c-4a11-84aa-538bed015d1e")
+	)
+	(sheet
+		(at 218.44 127.0)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "3b726d60-7564-49e3-90d1-8d7bc226bb75")
+		(property "Sheetname" "Endstufe_M1"
+			(at 218.44 126.288 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORT_Trolley_Regler_endstufe_m1.kicad_sch"
+			(at 218.44 150.448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ORT_Trolley_Regler"
+				(path "/9309f39e-1276-4b5b-8b54-9ed4ca253342"
+					(page "13")
+				)
+			)
+		)
+	)
+	(text "Blatt 13: Endstufe M1 (Wenden), Motorstecker J2"
+		(exclude_from_sim no)
+		(at 219.71 131.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6b4c549-5650-4ebd-a210-1286ee85c999")
+	)
+	(text "6 x BSC030N08NS5, 2 x 1 mOhm"
+		(exclude_from_sim no)
+		(at 219.71 136.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "509651e6-67ce-4f27-9f3e-5e797e943303")
+	)
+	(text "Motorstecker J2 (Wenden)"
+		(exclude_from_sim no)
+		(at 219.71 140.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82d3b35d-ca4f-4b85-ad69-00e58b5114e5")
+	)
+	(text "Treffersensor J15"
+		(exclude_from_sim no)
+		(at 219.71 144.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6bb9fef-7e71-49be-86bf-7c34ebad559c")
+	)
+	(text "Verbindungen zwischen den Blättern (globale Labels)"
+		(exclude_from_sim no)
+		(at 20.32 172.72 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "957ea7b3-55c8-47b5-94b6-702f1a84b24c")
+	)
+	(text "Eingang / 24V / 5V_3V3 / Regler_M0 / Endstufe_M0 / Regler_M1 / Endstufe_M1"
+		(exclude_from_sim no)
+		(at 20.32 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "671392a8-1c6b-4f7b-8429-c60b88f24230")
+	)
+	(text "SYS"
+		(exclude_from_sim no)
+		(at 76.2 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "440994e7-4b3d-4e00-bdd1-022b0f790392")
+	)
+	(text "ESP32 / Regler_M0 / Regler_M1"
+		(exclude_from_sim no)
+		(at 20.32 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "88be92eb-5ce3-4523-acd7-ee4dd4557d2a")
+	)
+	(text "SPI_MISO, SPI_MOSI, SPI_SCK"
+		(exclude_from_sim no)
+		(at 76.2 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7904201-9aa0-4dfc-8409-70818f4fff51")
+	)
+	(text "Programmierung / Regler_M0 / Regler_M1"
+		(exclude_from_sim no)
+		(at 20.32 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "67338983-cf2f-44c0-93a5-68f683c58a18")
+	)
+	(text "SWCLK, SWDIO"
+		(exclude_from_sim no)
+		(at 76.2 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87c4c4fe-a314-49f0-b402-f37c72afe23f")
+	)
+	(text "ESP32 / Anschluesse"
+		(exclude_from_sim no)
+		(at 20.32 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb51df0f-48c3-4db7-8455-3d5a7a3cfe2d")
+	)
+	(text "DATA1_IN, OLED_SCL, OLED_SDA"
+		(exclude_from_sim no)
+		(at 76.2 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8af520ee-0d8e-42d3-aeac-8c7678459a6b")
+	)
+	(text "ESP32 / Kamera"
+		(exclude_from_sim no)
+		(at 20.32 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8055c036-9520-45fd-a9f0-738b779dc482")
+	)
+	(text "CAM_HREF, CAM_PCLK, CAM_SIOC, CAM_SIOD, CAM_VSYNC, CAM_XCLK, CAM_Y2"
+		(exclude_from_sim no)
+		(at 76.2 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63f70b18-969c-44fb-8b65-fff5c0cdd3d9")
+	)
+	(text "CAM_Y3, CAM_Y4, CAM_Y5, CAM_Y6, CAM_Y7, CAM_Y8, CAM_Y9"
+		(exclude_from_sim no)
+		(at 76.2 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "47d4b055-4193-49b1-93ec-be6d540097ce")
+	)
+	(text "ESP32 / Regler_M0"
+		(exclude_from_sim no)
+		(at 20.32 199.39000000000001 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "768db6a9-b473-40bd-ae01-c6ed574ceaf2")
+	)
+	(text "SPI_CS_M0"
+		(exclude_from_sim no)
+		(at 76.2 199.39000000000001 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de840746-b0ac-45f9-b4f1-c8367e654200")
+	)
+	(text "ESP32 / Regler_M1"
+		(exclude_from_sim no)
+		(at 20.32 203.20000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f878418-7da3-401a-aa62-9ad8742fdcf3")
+	)
+	(text "SPI_CS_M1"
+		(exclude_from_sim no)
+		(at 76.2 203.20000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b4e2af9-fdc3-4807-ada7-ed9d33920ee9")
+	)
+	(text "EinAus / Anschluesse"
+		(exclude_from_sim no)
+		(at 20.32 207.01000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0156d24-0a35-48bd-ae6f-34b5dd3f13cf")
+	)
+	(text "TASTER"
+		(exclude_from_sim no)
+		(at 76.2 207.01000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aabee200-7072-406d-985a-acd5b6f9a869")
+	)
+	(text "EinAus / ESP32"
+		(exclude_from_sim no)
+		(at 20.32 210.82000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3acad8f6-4c2d-41c6-bb02-72834d4cde09")
+	)
+	(text "PWR_HOLD, TASTER_SENSE, VBUS_USB"
+		(exclude_from_sim no)
+		(at 76.2 210.82000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61476977-0325-4005-8cf6-ae1f05683c0b")
+	)
+	(text "Eingang / ESP32"
+		(exclude_from_sim no)
+		(at 20.32 214.63000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3332a1c-9f99-44ee-94f7-5824db29e85e")
+	)
+	(text "LADEN+, nPGD"
+		(exclude_from_sim no)
+		(at 76.2 214.63000000000002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fee652a8-d451-401b-ad71-f72af0da3fbf")
+	)
+	(text "Eingang / EinAus"
+		(exclude_from_sim no)
+		(at 20.32 218.44000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "70db7cd8-0331-4601-ae0c-66d29acf3d30")
+	)
+	(text "BATT+, EIN"
+		(exclude_from_sim no)
+		(at 76.2 218.44000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05498461-8187-408c-9489-4e6bfdfa1dad")
+	)
+	(text "Programmierung / Regler_M0"
+		(exclude_from_sim no)
+		(at 20.32 222.25000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5625cdec-5d48-4eea-a0d0-4c4f1c5ecba1")
+	)
+	(text "M0_NRST"
+		(exclude_from_sim no)
+		(at 76.2 222.25000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cadb622-c936-40c5-b452-b14edcc5190b")
+	)
+	(text "Programmierung / Regler_M1"
+		(exclude_from_sim no)
+		(at 20.32 226.06000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9cb511d-f475-4cac-8e30-ec9d6095fb5d")
+	)
+	(text "M1_NRST"
+		(exclude_from_sim no)
+		(at 76.2 226.06000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0576bea-2361-4b57-aad3-cc682e7a6e6d")
+	)
+	(text "Regler_M0 / Endstufe_M0"
+		(exclude_from_sim no)
+		(at 20.32 229.87000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "725c4ced-2157-4559-b9c9-b0c861d95bc4")
+	)
+	(text "M0_3VA, M0_5V, M0_A, M0_B, M0_BREMSE, M0_C, M0_GHA, M0_GHB, M0_GHC"
+		(exclude_from_sim no)
+		(at 76.2 229.87000000000003 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9fd34ae-6036-4493-8281-560a623795e6")
+	)
+	(text "M0_GLA, M0_GLB, M0_GLC, M0_HA, M0_HB, M0_HC, M0_OPAP, M0_OPBP, M0_SAN"
+		(exclude_from_sim no)
+		(at 76.2 233.68000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c0b189c-6670-4592-93a1-539ee720ae64")
+	)
+	(text "M0_SBN, M0_TBR, M0_TEMP, M0_VCC"
+		(exclude_from_sim no)
+		(at 76.2 237.49000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17feafaf-7657-467b-8384-67d0484c9cc1")
+	)
+	(text "Regler_M1 / Endstufe_M1"
+		(exclude_from_sim no)
+		(at 20.32 241.30000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "647fb3ec-19ab-41fa-8051-64f4060f14ac")
+	)
+	(text "M1_3VA, M1_5V, M1_A, M1_B, M1_C, M1_GHA, M1_GHB, M1_GHC, M1_GLA, M1_GLB"
+		(exclude_from_sim no)
+		(at 76.2 241.30000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f505e07-bbc5-4910-bf2c-3edb48b151a0")
+	)
+	(text "M1_GLC, M1_HA, M1_HB, M1_HC, M1_OPAP, M1_OPBP, M1_SAN, M1_SBN, M1_TEMP"
+		(exclude_from_sim no)
+		(at 76.2 245.11000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d76b8286-d50f-4e47-bcb5-e43cfaf8d531")
+	)
+	(text "M1_TREFFER"
+		(exclude_from_sim no)
+		(at 76.2 248.92000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "19e5d9e9-f19c-4eef-a031-98ab0c8b18cb")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

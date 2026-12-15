@@ -1,0 +1,28 @@
+# PCB_ORT_001_R01 – ORT-Trolley Reglerplatine
+
+KiCad-10-Projekt `ORT_Trolley_Regler`: eine Platine 154 × 90 mm, 4 Lagen, für den ORT-Trolley.
+
+- ESP32-S3-WROOM-1U mit Kamera-Anschluss (OV5640), USB-C, Qwiic/OLED
+- Eingang Akku 10S (XT60) mit LM5060-Hauptschalter, Verpolungsschutz und Ladeeingang
+- Wandler 24 V, 5 V, 3,3 V
+- zwei Motorregler STSPIN32G4 (M0 Fahren, M1 Wenden) mit Bremswiderstand
+- Treffersensor-Eingang (Piezo) am Wendemotor-Regler
+
+## Inhalt
+
+| Datei | Inhalt |
+|---|---|
+| `ORT_Trolley_Regler.kicad_pro` | KiCad-Projekt (Schaltplan mit Unterblättern, Platine) |
+| `ORT_Trolley_Regler_Schaltplan.pdf` | Schaltplan als PDF |
+| `ORT_Trolley_Regler_top.png`, `_bottom.png`, `_3d.png`, `_3d_oben.png` | Ansichten |
+| `ORT.pretty`, `ORT.kicad_sym`, `3d/` | eigene Footprints, Symbole, 3D-Modelle |
+| `erc.json`, `drc.json` | Prüfberichte (ERC 0 Fehler, DRC 0 Fehler, 0 offen) |
+
+![Unterseite](ORT_Trolley_Regler_bottom.png)
+![Oberseite 3D](ORT_Trolley_Regler_3d_oben.png)
+
+## Stand
+
+Schaltplan und Layout werden von Python-Skripten erzeugt (Repository ORT_MQTT, `ORT-Trolley/cad`, Stand 17153d7);
+Änderungen dort vornehmen, nicht von Hand in KiCad. Noch kein Fertigungsstand: Gerber/Bestückungsdaten fehlen,
+die Schaltung ist nicht aufgebaut und nicht gemessen.

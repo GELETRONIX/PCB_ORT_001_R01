@@ -1,0 +1,109 @@
+(footprint "Wanne_2x05_P1.27mm_SMD"
+	(version 20241229)
+	(generator "kicad-footprint-generator")
+	(layer "F.Cu")
+	(descr "surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows")
+	(tags "Surface mounted pin header SMD 2x05 1.27mm double row")
+	(property "Reference" "REF**"
+		(at 0 -4.285 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PinHeader_2x05_P1.27mm_Vertical_SMD"
+		(at 0 4.285 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.95 -2.54)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 1.95 -2.54)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -1.95 -1.27)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 1.95 -1.27)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -1.95 0)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 1.95 0)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -1.95 1.27)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 1.95 1.27)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -1.95 2.54)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 1.95 2.54)
+		(size 2.4 0.74)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Wanne_2x05_P1.27.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(fp_rect (start -2.500 -6.300) (end 2.500 6.300) (stroke (width 0.10) (type solid)) (fill no) (layer "F.Fab"))
+	(fp_rect (start -3.400 -6.550) (end 3.400 6.550) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(fp_line (start -2.600 -6.400) (end 2.600 -6.400) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -2.600 -6.400) (end -2.600 -3.968) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 2.600 -6.400) (end 2.600 -3.968) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -2.600 6.400) (end 2.600 6.400) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -2.600 6.400) (end -2.600 3.968) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 2.600 6.400) (end 2.600 3.968) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -3.700 -2.15) (end -3.700 2.15) (stroke (width 0.3) (type solid)) (layer "F.SilkS"))
+)

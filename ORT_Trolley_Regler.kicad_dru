@@ -1,0 +1,4 @@
+(version 1)
+(rule "USB-C Fuehrungsstifte (Herstellerlayout)"
+  (constraint hole_clearance (min 0.15mm))
+  (condition "A.memberOfFootprint('J7') && B.memberOfFootprint('J7')"))
