@@ -45,7 +45,7 @@ Please state: PCB price, component price, assembly price, tooling/stencil (one-t
 |---|---|
 | SMD parts | 304, **all on the bottom side** (file name "B" / "bottom") |
 | SMD pads | 1103 |
-| Through-hole parts | 17 (55 solder joints): 13 on the bottom side, 4 connectors on the top side |
+| Through-hole parts | 16 (52 solder joints): 12 on the bottom side, 4 connectors on the top side |
 | BOM lines | 107 |
 | Smallest passive | 0603 |
 | Fine pitch | 2 × QFN-64, 0.5 mm pitch, 9 × 9 mm, with exposed pad (STSPIN32G4); 1 × FPC connector 0.5 mm pitch, 24 pins |
@@ -58,14 +58,17 @@ Notes:
 
 - The top side has only 4 through-hole connectors (J1, J2, J3, J4). Their solder joints are on the bottom side, between SMD parts. We expect hand or selective soldering for them.
 - 8 electrolytic capacitors (10 mm diameter, radial) and one axial power resistor (body 25 mm × 9 mm) are through-hole parts on the bottom side.
+- J5 is **not populated** (marked DNP in the BOM). We solder a cable into these holes ourselves.
 - No programming, no functional test, no conformal coating.
 
 ## 4. Components
 
 Please quote **turnkey**: you buy all parts.
 
-- Semiconductors and connectors: original manufacturer part only. The main parts are listed below.
-- Resistors and ceramic capacitors: you may choose the brand (for example Yageo, Samsung, Murata) if value, tolerance, voltage and package are the same. Capacitors: X7R, or X5R for values ≥ 10 µF.
+- The BOM file gives manufacturer and manufacturer part number (MPN) for every line.
+- Semiconductors and connectors: original manufacturer part only. The main parts are also listed below.
+- Resistors and ceramic capacitors: the MPN in the BOM is our proposal. You may use another brand (for example Yageo, Samsung, Murata) if value, tolerance, voltage, dielectric and package are the same.
+- Electrolytic capacitors 220 µF / 63 V (C123–C126, C223–C226): body 10 mm diameter, **maximum height 20 mm**, lead pitch 5 mm. Please check the height if you propose another part.
 - Please send us your sourced BOM with manufacturer part numbers for approval **before** you buy.
 - If a part is not available or has a long lead time, please tell us. Do not replace it without our approval.
 
@@ -89,7 +92,7 @@ Please quote **turnkey**: you buy all parts.
 | 1 | J4 | 1-770870-1 (Mini-Universal MATE-N-LOK, 3 pos.) | TE Connectivity |
 | 1 | J3 | XT60-M (PCB, vertical) | AMASS |
 
-The complete list is in the BOM file.
+The complete list with MPNs is in the BOM file.
 
 ## 5. Files in the archive
 
@@ -101,7 +104,7 @@ The complete list is in the BOM file.
 | `gerber/*.gto, .gbo` | Silkscreen top, bottom |
 | `gerber/*.gm1` | Board outline |
 | `gerber/*-PTH.drl, *-NPTH.drl` | Drill files (Excellon, mm), with drill maps as PDF |
-| `bestueckung/GTX_PCB_ORT_001_R01_bom.csv` | Bill of materials |
+| `bestueckung/GTX_PCB_ORT_001_R01_bom.csv` | Bill of materials with manufacturer and MPN |
 | `bestueckung/GTX_PCB_ORT_001_R01_pos.csv` | Pick-and-place file (mm, both sides) |
 
 Layer order from top to bottom: F_Cu – In1_Cu – In2_Cu – B_Cu.
