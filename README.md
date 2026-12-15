@@ -18,14 +18,14 @@ KiCad-10-Projekt `GTX_PCB_ORT_001_R01` (im Repository ORT_MQTT: `ORT_Trolley_Reg
 | `ORT.pretty`, `ORT.kicad_sym`, `3d/` | eigene Footprints, Symbole, 3D-Modelle |
 | `erc.json`, `drc.json` | Prüfberichte (ERC 0 Fehler, DRC 0 Fehler, 0 offen) |
 | `fertigung/`, `GTX_PCB_ORT_001_R01_fertigung.zip` | Fertigungsdaten: Gerber, Bohrdaten, Stückliste, Bestückungsdatei, Ordner `ansicht` mit STEP der Baugruppe und Bildern |
-| `RFQ_PCBA.md` | Fertigungsanfrage PCBA (englisch, 100 Stück) |
-| `Anfrage_PCBA_DE.md` | Fertigungsanfrage PCBA (deutsch, 5 Vorabmuster und 100 Stück nach Freigabe) |
+| `RFQ_PCBA.md`, `RFQ_PCBA.pdf` | Fertigungsanfrage PCBA (englisch, 100 Stück) |
+| `Anfrage_PCBA_DE.md`, `Anfrage_PCBA_DE.pdf` | Fertigungsanfrage PCBA (deutsch, 5 Vorabmuster und 100 Stück nach Freigabe) |
 
 ![Unterseite](GTX_PCB_ORT_001_R01_bottom.png)
 ![Oberseite 3D](GTX_PCB_ORT_001_R01_3d_oben.png)
 
 ## Stand
 
-Schaltplan und Layout werden von Python-Skripten erzeugt (Repository ORT_MQTT, `ORT-Trolley/cad`, Stand 56f1bf3);
+Schaltplan und Layout werden von Python-Skripten erzeugt (Repository ORT_MQTT, `ORT-Trolley/cad`, Stand 2f7d05c);
 Änderungen dort vornehmen, nicht von Hand in KiCad. Die Fertigungsdaten sind erzeugt, aber noch von keinem Hersteller geprüft (DFM); die Stückliste nennt Hersteller und Herstellernummer je Zeile,
 davon ist nur ein Teil bei Distributoren nachgesehen. Die Schaltung ist nicht aufgebaut und nicht gemessen.
