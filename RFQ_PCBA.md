@@ -1,8 +1,8 @@
 # Request for Quotation – PCB fabrication and assembly (PCBA)
 
 **Project:** GTX_PCB_ORT_001_R01 (motor controller board, revision R01)
-**Customer:** Geletronix GmbH, Auf dem Forst 18, 51375 Leverkusen, Germany (VAT ID DE453357990)
-**Contact:** Gerhard Lechner, info@geletronix.com, +49 1556 1029119
+**Customer:** Geletronix GmbH, Campusallee 24a, 51379 Leverkusen, Germany (VAT ID DE453357990)
+**Contact:** Gerhard Lechner, info@geletronix.com, +49 172 2998673
 **Date:** 15 December 2026
 
 Dear Sir or Madam,
@@ -106,12 +106,14 @@ The complete list with MPNs is in the BOM file.
 | `gerber/*-PTH.drl, *-NPTH.drl` | Drill files (Excellon, mm), with drill maps as PDF |
 | `bestueckung/GTX_PCB_ORT_001_R01_bom.csv` | Bill of materials with manufacturer and MPN |
 | `bestueckung/GTX_PCB_ORT_001_R01_pos.csv` | Pick-and-place file (mm, both sides) |
+| `ansicht/GTX_PCB_ORT_001_R01.step` | 3D model of the assembled board (STEP), for reference only |
+| `ansicht/*.png` | Pictures: top, bottom, 3D views |
 
 Layer order from top to bottom: F_Cu – In1_Cu – In2_Cu – B_Cu.
 
 ## 6. Delivery
 
-- Delivery address: Geletronix GmbH, Auf dem Forst 18, 51375 Leverkusen, Germany
+- Delivery address: Geletronix GmbH, Campusallee 24a, 51379 Leverkusen, Germany
 - Please quote DAP (delivered, duties not paid) by express courier.
 - Packing: ESD bags, one board per bag.
 

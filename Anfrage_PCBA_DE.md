@@ -1,13 +1,21 @@
 # Anfrage: Leiterplatte und Bestückung GTX_PCB_ORT_001_R01
 
-**Anfragender:** Geletronix GmbH, Auf dem Forst 18, 51375 Leverkusen (USt-IdNr. DE453357990)
-**Ansprechpartner:** Gerhard Lechner, info@geletronix.com, +49 1556 1029119
+**Anfragender:** Geletronix GmbH, Campusallee 24a, 51379 Leverkusen (USt-IdNr. DE453357990)
+**Ansprechpartner:** Gerhard Lechner, info@geletronix.com, +49 172 2998673
 **Datum:** 15.12.2026
 **Projekt:** GTX_PCB_ORT_001_R01, Reglerplatine (ESP32-S3 und zwei Motorregler), Revision R01
 
 Sehr geehrte Damen und Herren,
 
 wir bitten um Ihr Angebot für die Fertigung und Bestückung der unten beschriebenen Baugruppe, einschließlich Leiterplatte und Materialbeschaffung. Alle Fertigungsdaten liegen im Anhang `GTX_PCB_ORT_001_R01_fertigung.zip`.
+
+![Unterseite (Bestückungsseite)](GTX_PCB_ORT_001_R01_bottom.png)
+
+*Unterseite mit allen SMD-Bauteilen. Die Ansicht ist von unten, also gespiegelt.*
+
+![Oberseite mit den Steckverbindern](GTX_PCB_ORT_001_R01_3d_oben.png)
+
+*Oberseite: nur die vier bedrahteten Steckverbinder.*
 
 ## 1. Mengen und Ablauf
 
@@ -110,12 +118,14 @@ Die Mengen gelten je Baugruppe.
 | `gerber/*-PTH.drl, *-NPTH.drl` | Bohrdaten (Excellon, mm), dazu Bohrpläne als PDF |
 | `bestueckung/GTX_PCB_ORT_001_R01_bom.csv` | Stückliste mit Hersteller und Herstellernummer |
 | `bestueckung/GTX_PCB_ORT_001_R01_pos.csv` | Bestückungsdaten (mm, beide Seiten) |
+| `ansicht/GTX_PCB_ORT_001_R01.step` | 3D-Modell der bestückten Baugruppe (STEP) |
+| `ansicht/*.png` | Bilder: Oberseite, Unterseite, 3D-Ansichten |
 
-Lagenfolge von oben nach unten: F_Cu – In1_Cu – In2_Cu – B_Cu. Schaltplan (PDF) und KiCad-Projekt senden wir auf Wunsch zu.
+Lagenfolge von oben nach unten: F_Cu – In1_Cu – In2_Cu – B_Cu. Das 3D-Modell dient nur der Ansicht; einige Bauteile sind darin vereinfacht dargestellt. Schaltplan (PDF) und KiCad-Projekt senden wir auf Wunsch zu.
 
 ## 6. Lieferung
 
-- Lieferanschrift: Geletronix GmbH, Auf dem Forst 18, 51375 Leverkusen
+- Lieferanschrift: Geletronix GmbH, Campusallee 24a, 51379 Leverkusen
 - Lieferung frei Haus, einzeln in ESD-Beuteln verpackt.
 - Bitte nennen Sie die Lieferzeit für Los 1 ab Auftrag und für Los 2 ab Freigabe.
 
